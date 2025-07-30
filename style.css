@@ -7,27 +7,39 @@
   height: 100vh;
   color: white;
   font-family: Arial, Helvetica, sans-serif;
+  text-align: center;
 }
 
 .Calculadora {
   position: absolute;
-  background-color: #000000;
+  background-color: rgba(0, 0, 0, 0.8);
   top: 50%;
   left: 50%;
   transform: translate(-50%,-50%);
   border-radius: 15px;
   padding: 15px;
 }
-.button {
+.botao {
   border-radius: 60px;
   width: 50px;
   height: 50px;
-  font-size: 50px;
+  font-size: 30px;
   cursor: pointer;
-  background-color: #3a3939;
+  margin: 3px;
+  background-color: rgba(31, 31, 31, 31);
   border: none;
   color: white;
 }
-.button:hover {
+.botao:hover{
   background-color: #343434;
+}
+#resultado {
+  background-color: white;
+  width: 207px;
+  height: 30px;
+  margin: 5px;
+  font-size: 25px;
+  color: black;
+  text-align: right;
+  padding: 5px;
 }
